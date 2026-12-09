@@ -65,8 +65,8 @@ html{scroll-behavior:smooth}
 .pic::before{content:"";position:absolute;width:min(440px,95%);aspect-ratio:1;border-radius:50%;background:var(--card)}
 .pic .mock{position:relative;width:min(300px,78%);height:auto;display:block;transform:rotate(-6deg);filter:drop-shadow(0 18px 30px rgba(16,60,110,.18))}
 .note{font-size:14px;margin-top:22px;opacity:.8}
-.ask{display:inline-flex;flex-direction:column;align-items:center;gap:6px}
-.ask small{font-size:14px;color:var(--text)}
+.ask{display:inline-flex;flex-direction:column;align-items:center;gap:4px}
+.ask small{font-size:11px;line-height:1.3;color:var(--text);opacity:.85}
 .end .ask small{color:#cfe0f2}
 @media(max-width:760px){.hero .wrap{grid-template-columns:1fr;gap:0}.hero .txt{padding-bottom:32px}.pic .mock{width:min(250px,70%)}}
 </style>
@@ -168,6 +168,11 @@ blockquote b{display:block;color:var(--ink);font-weight:500}
 .side h3{font-size:18px;margin-bottom:6px}
 .side ul{margin:0 0 18px;padding:0 20px 0 0}
 .side ul:last-child{margin-bottom:0}
+.sides{margin-top:26px;display:flex;flex-direction:column}
+.sides .side{margin-top:0}
+.join{position:relative;display:grid;place-items:center;height:60px}
+.join::before{content:"";position:absolute;top:0;bottom:0;width:2px;background:var(--line)}
+.join span{position:relative;width:42px;height:42px;border-radius:50%;border:2px solid var(--teal);background:var(--bg);color:var(--teal);display:grid;place-items:center}
 @media(max-width:760px){.how .wrap{grid-template-columns:1fr}}
 </style>
 <section class="band how" id="how">
@@ -182,11 +187,11 @@ blockquote b{display:block;color:var(--ink);font-weight:500}
     <li><h3>הכלי אצל כל הצוות</h3><p>אחרי האישור נוסיף בדיקות אוטומטיות כדי שהכלי ימשיך לתת תוצאות אמינות, ונמשיך ללוות.</p></li>
    </ol>
   </div>
-  <div class="side">
+  <div class="sides"><div class="side">
    <h3>מה אתם מביאים</h3>
    <ul><li>תהליך שהצוות רוצה לשפר</li><li>את הידע הרפואי ואישור התוכן</li><li>פינוי זמן לשיחת היכרות ולבדיקת הכלי</li></ul>
-   <h3>מה אנחנו מביאים</h3>
-   <ul><li>צוותי אפיון, מחקר ופיתוח</li><li>פתרון שנבנה סביב הצרכים שלכם, לא תבנית מוכנה</li><li>בדיקות ותחזוקה של הכלי</li><li>ליווי לאורך כל הדרך</li></ul>
+   </div><div class="join" aria-hidden="true"><span><svg width="18" height="18" viewBox="0 0 18 18"><path d="M9 2v14M2 9h14" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></span></div><div class="side"><h3>מה אנחנו מביאים</h3>
+   <ul><li>צוותי אפיון, מחקר ופיתוח</li><li>פתרון שנבנה סביב הצרכים שלכם, לא תבנית מוכנה</li><li>בדיקות ותחזוקה של הכלי</li><li>ליווי לאורך כל הדרך</li></ul></div>
   </div>
  </div>
 </section>
